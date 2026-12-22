@@ -39,7 +39,7 @@
     "php": "^8.5",
     "symfony/cache": "^7.0|^8.0",
     "symfony/contracts": "^2.5|^3.4",
-    "phpmailer/phpmailer": "^6.6",
+    "phpmailer/phpmailer": "^7.4",
     "thecodingmachine/safe": "^3"
   },
   "config": {
