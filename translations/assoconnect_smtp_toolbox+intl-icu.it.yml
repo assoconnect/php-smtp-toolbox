@@ -1,0 +1,18 @@
+bounce:
+  reason:
+    inactive: "La casella di posta del destinatario è stata disattivata."
+    quota: "La casella di posta del destinatario è piena e non può più ricevere email."
+    none: "Non siamo riusciti a interpretare il motivo del mancato invio comunicato dal server di posta."
+    other: ""
+    spam: "Il server del destinatario ha identificato la tua email come spam e rifiuta di riceverla."
+    unknown_user: "L’indirizzo email non è corretto."
+  tips:
+    contact: "Informa il destinatario di questo problema affinché possa essere risolto."
+    none: ""
+    review: "Controlla l’indirizzo registrato: potrebbe contenere un errore di battitura."
+invalid_address:
+  no_at_symbol: "L’indirizzo {email} non contiene il simbolo @"
+  no_mx_servers: "Nessun server di posta è configurato per il dominio {domain}"
+  unknown_user: >
+    L’indirizzo {email} non esiste presso {domain}:
+    {smtpResponse}

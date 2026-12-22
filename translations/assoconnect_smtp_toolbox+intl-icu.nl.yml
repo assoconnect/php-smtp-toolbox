@@ -1,0 +1,18 @@
+bounce:
+  reason:
+    inactive: "De mailbox van de ontvanger is uitgeschakeld."
+    quota: "De mailbox van de ontvanger is vol en kan geen e-mails meer ontvangen."
+    none: "We konden de reden van de mislukte verzending die de mailserver heeft doorgegeven niet interpreteren."
+    other: ""
+    spam: "De server van de ontvanger heeft je e-mail als spam aangemerkt en weigert deze te ontvangen."
+    unknown_user: "Het e-mailadres is onjuist."
+  tips:
+    contact: "Informeer de ontvanger over dit probleem, zodat het kan worden opgelost."
+    none: ""
+    review: "Controleer het opgeslagen adres: het bevat misschien een typfout."
+invalid_address:
+  no_at_symbol: "Het adres {email} bevat geen @-teken"
+  no_mx_servers: "Er is geen mailserver ingesteld voor het domein {domain}"
+  unknown_user: >
+    Het adres {email} bestaat niet bij {domain}:
+    {smtpResponse}
