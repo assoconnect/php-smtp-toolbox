@@ -21,7 +21,7 @@ class TranslationCatalogueTest extends TestCase
     private const string REFERENCE_LOCALE = 'en';
 
     /** Every locale the catalogues are expected to cover. */
-    private const array EXPECTED_LOCALES = ['en', 'fr', 'es'];
+    private const array EXPECTED_LOCALES = ['en', 'fr', 'es', 'it', 'nl'];
 
     /** @return iterable<string, array{locale: string}> */
     public static function provideLocales(): iterable
